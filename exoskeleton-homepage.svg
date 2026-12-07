@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" fill="none">
+  <title>The Ethics of Robotic Exoskeletons — homepage concept</title>
+  <desc>An editable homepage concept for a multimodal ethics project about robotic exoskeletons.</desc>
+  <rect id="background" width="1440" height="1024" fill="#101417"/>
+
+  <g id="ambient-glow" opacity="0.8">
+    <circle cx="1120" cy="170" r="260" fill="#193C3A" opacity="0.3"/>
+    <circle cx="1120" cy="170" r="170" fill="#2C7167" opacity="0.12"/>
+  </g>
+
+  <g id="top-navigation">
+    <text x="72" y="69" fill="#F3F5F2" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="2">EXO/ETHICS</text>
+    <text x="1064" y="69" fill="#A8B4B0" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1">A MULTIMODAL RESEARCH PROJECT</text>
+    <line x1="72" y1="95" x2="1368" y2="95" stroke="#33413F"/>
+  </g>
+
+  <g id="hero">
+    <text x="72" y="174" fill="#83D6C5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2">THE ETHICS OF</text>
+    <text x="72" y="251" fill="#F3F5F2" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-3">ROBOTIC</text>
+    <text x="72" y="326" fill="#F3F5F2" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-3">EXOSKELETONS</text>
+    <text x="74" y="382" fill="#B8C1BE" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400">Technology is changing what the human body can do.</text>
+    <text x="74" y="414" fill="#B8C1BE" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400">Who decides what it should be expected to do?</text>
+
+    <g id="explore-button">
+      <rect x="72" y="470" width="214" height="58" rx="29" fill="#8FE2D0"/>
+      <text x="101" y="506" fill="#10201E" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1">EXPLORE THE PROJECT</text>
+      <path d="M258 492L270 499L258 506" stroke="#10201E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="74" y="565" fill="#7F8D89" font-family="Arial, Helvetica, sans-serif" font-size="13">A guided investigation into assistance, expectation, and responsibility.</text>
+  </g>
+
+  <g id="exoskeleton-illustration" transform="translate(1015 122)">
+    <circle cx="160" cy="82" r="35" stroke="#8FE2D0" stroke-width="3" opacity="0.9"/>
+    <path d="M160 117V250M160 150L97 222M160 150L223 222M160 250L110 382M160 250L210 382" stroke="#8FE2D0" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+    <path d="M126 139Q160 124 194 139L207 243Q160 267 113 243L126 139Z" fill="#83D6C5" opacity="0.12" stroke="#83D6C5" stroke-width="2"/>
+    <path d="M106 218L78 258M214 218L242 258M110 382L83 397M210 382L237 397" stroke="#83D6C5" stroke-width="11" stroke-linecap="round" opacity="0.55"/>
+    <circle cx="160" cy="150" r="7" fill="#F2B866"/>
+    <circle cx="97" cy="222" r="6" fill="#F2B866"/>
+    <circle cx="223" cy="222" r="6" fill="#F2B866"/>
+    <circle cx="160" cy="250" r="7" fill="#F2B866"/>
+    <circle cx="110" cy="382" r="6" fill="#F2B866"/>
+    <circle cx="210" cy="382" r="6" fill="#F2B866"/>
+    <path d="M36 82H101M219 82H282" stroke="#4C6D67" stroke-dasharray="4 7"/>
+    <path d="M36 82L46 77V87L36 82ZM282 82L272 77V87L282 82Z" fill="#4C6D67"/>
+    <text x="0" y="52" fill="#83D6C5" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1">HUMAN + MACHINE</text>
+    <text x="231" y="112" fill="#F2B866" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1">ASSIST</text>
+  </g>
+
+  <g id="project-directory">
+    <rect x="72" y="660" width="1296" height="292" rx="14" fill="#17201F" stroke="#2F3C3A"/>
+    <text x="104" y="707" fill="#83D6C5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">PROJECT DIRECTORY</text>
+    <text x="104" y="742" fill="#E8EEEB" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">Choose a question to investigate.</text>
+    <line x1="104" y1="770" x2="1336" y2="770" stroke="#33413F"/>
+
+    <g id="directory-item-01">
+      <text x="104" y="813" fill="#F2B866" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">01</text>
+      <text x="148" y="813" fill="#F3F5F2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">THE TECHNOLOGY</text>
+      <text x="148" y="838" fill="#8F9E99" font-family="Arial, Helvetica, sans-serif" font-size="13">What are exoskeletons?</text>
+      <path d="M404 808H432L422 798M432 808L422 818" stroke="#83D6C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="directory-item-02">
+      <text x="515" y="813" fill="#F2B866" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">02</text>
+      <text x="559" y="813" fill="#F3F5F2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">APPLICATIONS</text>
+      <text x="559" y="838" fill="#8F9E99" font-family="Arial, Helvetica, sans-serif" font-size="13">Rehabilitation and work</text>
+      <path d="M815 808H843L833 798M843 808L833 818" stroke="#83D6C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="directory-item-03">
+      <text x="926" y="813" fill="#F2B866" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">03</text>
+      <text x="970" y="813" fill="#F3F5F2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">THE EVIDENCE</text>
+      <text x="970" y="838" fill="#8F9E99" font-family="Arial, Helvetica, sans-serif" font-size="13">Promise versus proof</text>
+      <path d="M1226 808H1254L1244 798M1254 808L1244 818" stroke="#83D6C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <line x1="104" y1="864" x2="1336" y2="864" stroke="#33413F"/>
+    <g id="directory-item-04">
+      <text x="104" y="907" fill="#F2B866" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">04</text>
+      <text x="148" y="907" fill="#F3F5F2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">ETHICAL DILEMMAS</text>
+      <text x="148" y="932" fill="#8F9E99" font-family="Arial, Helvetica, sans-serif" font-size="13">Autonomy, safety, privacy</text>
+    </g>
+    <g id="directory-item-05">
+      <text x="515" y="907" fill="#F2B866" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">05</text>
+      <text x="559" y="907" fill="#F3F5F2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">YOUR THOUGHTS</text>
+      <text x="559" y="932" fill="#8F9E99" font-family="Arial, Helvetica, sans-serif" font-size="13">Would you wear one?</text>
+    </g>
+    <g id="directory-item-06">
+      <text x="926" y="907" fill="#F2B866" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">06</text>
+      <text x="970" y="907" fill="#F3F5F2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">THE FUTURE</text>
+      <text x="970" y="932" fill="#8F9E99" font-family="Arial, Helvetica, sans-serif" font-size="13">Principles for responsible use</text>
+    </g>
+  </g>
+
+  <g id="footer-note">
+    <text x="72" y="995" fill="#61716C" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1">ARU THIAGARAJAH  /  NOVEMBER 2026</text>
+    <text x="1368" y="995" text-anchor="end" fill="#61716C" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1">SCROLL TO BEGIN</text>
+  </g>
+</svg>
