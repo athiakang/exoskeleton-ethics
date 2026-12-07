@@ -214,3 +214,26 @@ h1, h2 { margin: 0; font-family: var(--display); font-weight: 400; letter-spacin
   .planning-notes { padding: 1rem; }
   .planning-notes h3 { font-size: 1.7rem; }
 }
+.project-brief { padding: 4.5rem 0 5rem; border-top: 1px solid var(--line); }
+.project-brief-heading { max-width: 760px; margin-bottom: 2rem; }
+.project-brief-heading h2 { font-size: clamp(2.2rem, 4vw, 4rem); }
+.project-brief-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.project-brief-grid article { min-height: 190px; padding: 1.35rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.project-brief-grid h3 { margin: .45rem 0 .7rem; font-family: var(--display); font-size: 1.45rem; font-weight: 400; }
+.project-brief-grid article > p:last-child { margin: 0; color: var(--muted); font-size: .88rem; }
+.evidence-source-note { margin-top: 1rem; padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); color: var(--muted); font-size: .82rem; }
+.evidence-source-note strong { color: var(--text); }
+.evidence-source-note a, .source-list a { color: var(--teal); font-weight: 750; }
+.sources-section { padding-bottom: 7rem; }
+.sources-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
+.source-card { display: grid; grid-template-columns: 2.2rem 1fr; gap: .8rem; padding: 1.15rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.source-number { color: var(--teal); }
+.source-card h3 { margin: 0 0 .35rem; font-family: var(--display); font-size: 1.2rem; font-weight: 400; }
+.source-card p { margin: 0; color: var(--muted); font-size: .82rem; }
+.source-card p + p { margin-top: .55rem; }
+.source-list { margin: 2rem 0 0; padding: 1rem 1.15rem 1rem 2.25rem; border-left: 2px solid var(--teal); color: var(--muted); font-size: .82rem; }
+.source-list li + li { margin-top: .55rem; }
+.source-disclaimer { max-width: 760px; margin-top: 1.5rem; color: var(--quiet); font-size: .78rem; }
+@media (max-width: 900px) { .project-brief-grid, .sources-grid { grid-template-columns: 1fr; } }
+@media (max-width: 580px) { .project-brief { padding-top: 3.5rem; }.project-brief-grid article { min-height: auto; }.sources-section { padding-bottom: 5rem; } }
+.diagram-note { margin-top: 1.6rem; color: var(--quiet); font-size: .76rem; }

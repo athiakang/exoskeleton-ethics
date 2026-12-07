@@ -1,6 +1,6 @@
 # Exo / Ethics
 
-A Figma-ready editorial website direction for **The Ethics of Robotic Exoskeletons**. The build is a static GitHub Pages site; the Technology section loads the uploaded `main.stl` mesh as a clean, unlabelled 3D figure with a CSS fallback, and the `assets/` folder contains the wired page imagery.
+A public-facing interactive website about **The Ethics of Robotic Exoskeletons**, designed for a general audience and grounded in technical evidence, uncertainty, and practical safeguards. The build is a static GitHub Pages site; the Technology section loads the uploaded `main.stl` mesh with a CSS fallback, and the `assets/` folder contains the wired page imagery.
 
 ## Run locally
 
@@ -14,8 +14,8 @@ Open `http://localhost:4173/`.
 
 ## Structure
 
-- `index.html` — semantic page sections and accessible interaction targets
 - `styles.css` — shared charcoal editorial tokens, warm off-white type, teal/amber accents, responsive layouts, focus states, and reduced-motion rules
+- `index.html` — semantic page sections, explicit audience/purpose framing, source trail, and accessible interaction targets
 - `script.js` — sticky section state, direct section navigation, section back/next links, component dropdowns, ethical accordion, three-step scenario, role lens, reflection copy/print actions, principles accordion, and keyboard labels
 - `stl-viewer.js` — Three.js STL loader, orbit controls, resize handling, and unlabelled fallback behavior
 - `assets/` — uploaded page imagery used by the hero, technology comparison, and application cards
